@@ -1,0 +1,11 @@
+grandalf==0.8
+langchain==0.2.16
+langchain-core==0.2.41
+langchain-openai==0.1.25
+langgraph==0.2.39
+langgraph-checkpoint==2.0.0
+python-dotenv==1.0.1
+sendgrid==6.11.0
+serpapi==0.1.5
+streamlit==1.38.0
+pyarrow==19.0.1
